@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2200" height="3330" viewBox="0 0 2200 3330">
+<title>Варіанти використання Modelynx</title>
+<desc>Два актори: неавторизований та авторизований користувач. Спільні відкриті функції пов’язані з обома акторами. Серверне збереження, JSON і SVG/PNG розділено. Операції редагування спеціалізують загальний сценарій редагування.</desc>
+<rect width="2200" height="3330" fill="white"/>
+<polyline points="430,45 2150,45 2150,3160 430,3160 430,45" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<text x="1290" y="92.0" fill="#000000" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle" dominant-baseline="central">Modelynx – вебзастосунок для конструювання UML-діаграм</text>
+<ellipse cx="215.0" cy="410.0" rx="20.0" ry="20.0" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+<polyline points="215,430 215,505" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="168,460 262,460" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="170,560 215,505 260,560" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<text x="215" y="585.7" fill="#000000" font-family="Arial, sans-serif" font-size="30" font-weight="400" text-anchor="middle" dominant-baseline="central">Неавторизований</text>
+<text x="215" y="622.3000000000001" fill="#000000" font-family="Arial, sans-serif" font-size="30" font-weight="400" text-anchor="middle" dominant-baseline="central">користувач</text>
+<ellipse cx="215.0" cy="1780.0" rx="20.0" ry="20.0" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+<polyline points="215,1800 215,1875" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="168,1830 262,1830" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="170,1930 215,1875 260,1930" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<text x="215" y="1955.7" fill="#000000" font-family="Arial, sans-serif" font-size="30" font-weight="400" text-anchor="middle" dominant-baseline="central">Авторизований</text>
+<text x="215" y="1992.3" fill="#000000" font-family="Arial, sans-serif" font-size="30" font-weight="400" text-anchor="middle" dominant-baseline="central">користувач</text>
+<ellipse cx="850.0" cy="200.0" rx="275.0" ry="74.0" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+<text x="850" y="180.48" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">Переглянути</text>
+<text x="850" y="219.51999999999998" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">головну сторінку</text>
+<ellipse cx="850.0" cy="380.0" rx="275.0" ry="74.0" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+<text x="850" y="360.48" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">Ознайомитися</text>
+<text x="850" y="399.52000000000004" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">з інструкцією</text>
+<ellipse cx="850.0" cy="580.0" rx="275.0" ry="74.0" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+<text x="850" y="580.0" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">Зареєструватися</text>
+<ellipse cx="850.0" cy="760.0" rx="275.0" ry="74.0" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+<text x="850" y="740.48" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">Увійти</text>
+<text x="850" y="779.52" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">до облікового запису</text>
+<ellipse cx="850.0" cy="940.0" rx="275.0" ry="74.0" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+<text x="850" y="920.48" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">Вийти</text>
+<text x="850" y="959.52" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">з облікового запису</text>
+<ellipse cx="850.0" cy="1160.0" rx="275.0" ry="74.0" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+<text x="850" y="1140.48" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">Створити</text>
+<text x="850" y="1179.52" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">нову діаграму</text>
+<ellipse cx="850.0" cy="1400.0" rx="275.0" ry="74.0" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+<text x="850" y="1380.48" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">Імпортувати</text>
+<text x="850" y="1419.52" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">діаграму з JSON</text>
+<ellipse cx="850.0" cy="1630.0" rx="275.0" ry="74.0" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+<text x="850" y="1611.09" fill="#000000" font-family="Arial, sans-serif" font-size="31" font-weight="400" text-anchor="middle" dominant-baseline="central">Переглянути власні діаграми;</text>
+<text x="850" y="1648.9099999999999" fill="#000000" font-family="Arial, sans-serif" font-size="31" font-weight="400" text-anchor="middle" dominant-baseline="central">знайти потрібну</text>
+<ellipse cx="850.0" cy="1820.0" rx="275.0" ry="74.0" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+<text x="850" y="1800.48" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">Відкрити діаграму</text>
+<text x="850" y="1839.52" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">із власної бібліотеки</text>
+<ellipse cx="850.0" cy="2010.0" rx="275.0" ry="74.0" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+<text x="850" y="2010.0" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">Редагувати діаграму</text>
+<ellipse cx="850.0" cy="2200.0" rx="275.0" ry="74.0" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+<text x="850" y="2180.48" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">Зберегти діаграму</text>
+<text x="850" y="2219.52" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">на сервері</text>
+<ellipse cx="850.0" cy="2390.0" rx="275.0" ry="74.0" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+<text x="850" y="2370.48" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">Зберегти</text>
+<text x="850" y="2409.52" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">JSON-файл</text>
+<ellipse cx="850.0" cy="2580.0" rx="275.0" ry="74.0" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+<text x="850" y="2560.48" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">Експортувати</text>
+<text x="850" y="2599.52" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">діаграму у SVG</text>
+<ellipse cx="850.0" cy="2770.0" rx="275.0" ry="74.0" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+<text x="850" y="2750.48" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">Експортувати</text>
+<text x="850" y="2789.52" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">діаграму у PNG</text>
+<ellipse cx="850.0" cy="2960.0" rx="275.0" ry="74.0" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+<text x="850" y="2940.48" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">Відновити</text>
+<text x="850" y="2979.52" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">локальну чернетку</text>
+<ellipse cx="1770.0" cy="1100.0" rx="300.0" ry="74.0" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+<text x="1770" y="1080.48" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">Обрати тип</text>
+<text x="1770" y="1119.52" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">діаграми</text>
+<ellipse cx="1770.0" cy="1280.0" rx="300.0" ry="74.0" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+<text x="1770" y="1260.48" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">Обрати шаблон</text>
+<text x="1770" y="1299.52" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">або порожнє полотно</text>
+<ellipse cx="1770.0" cy="1460.0" rx="300.0" ry="74.0" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+<text x="1770" y="1440.48" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">Перевірити</text>
+<text x="1770" y="1479.52" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">JSON-документ</text>
+<ellipse cx="1770.0" cy="1740.0" rx="300.0" ry="74.0" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+<text x="1770" y="1740.0" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">Додати елемент</text>
+<ellipse cx="1770.0" cy="1930.0" rx="300.0" ry="74.0" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+<text x="1770" y="1910.48" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">Налаштувати</text>
+<text x="1770" y="1949.52" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">властивості елемента</text>
+<ellipse cx="1770.0" cy="2120.0" rx="300.0" ry="74.0" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+<text x="1770" y="2100.48" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">Додати зв’язок</text>
+<text x="1770" y="2139.52" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">між елементами</text>
+<ellipse cx="1770.0" cy="2310.0" rx="300.0" ry="74.0" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+<text x="1770" y="2310.0" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">Перемістити елемент</text>
+<ellipse cx="1770.0" cy="2500.0" rx="300.0" ry="74.0" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+<text x="1770" y="2480.48" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">Видалити елемент</text>
+<text x="1770" y="2519.52" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">або зв’язок</text>
+<ellipse cx="1770.0" cy="2690.0" rx="300.0" ry="74.0" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+<text x="1770" y="2670.48" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">Скасувати</text>
+<text x="1770" y="2709.52" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">або повторити дію</text>
+<ellipse cx="1770.0" cy="2880.0" rx="300.0" ry="74.0" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+<text x="1770" y="2860.48" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">Працювати з групою</text>
+<text x="1770" y="2899.52" fill="#000000" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central">елементів</text>
+<polyline points="262,460 380,460 575,200" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="262,460 380,460 575,380" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="262,460 380,460 575,580" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="262,460 380,460 575,760" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="262,1830 380,1830 575,200" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="262,1830 380,1830 575,380" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="262,1830 380,1830 575,940" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="262,1830 380,1830 575,1160" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="262,1830 380,1830 575,1400" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="262,1830 380,1830 575,1630" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="262,1830 380,1830 575,1820" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="262,1830 380,1830 575,2010" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="262,1830 380,1830 575,2200" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="262,1830 380,1830 575,2390" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="262,1830 380,1830 575,2580" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="262,1830 380,1830 575,2770" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="262,1830 380,1830 575,2960" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1125,1160 1280,1160 1280,1100 1470,1100" fill="none" stroke="#000000" stroke-width="3" stroke-dasharray="13 9"/>
+<polyline points="1454.4774880146908,1106.9319277020127 1470,1100 1454.4774880146908,1093.0680722979873" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<rect x="1267" y="1059" width="136" height="28" fill="white"/>
+<text x="1335" y="1073.0" fill="#000000" font-family="Arial, sans-serif" font-size="28" font-weight="400" text-anchor="middle" dominant-baseline="central">«include»</text>
+<polyline points="1125,1160 1240,1160 1240,1280 1470,1280" fill="none" stroke="#000000" stroke-width="3" stroke-dasharray="13 9"/>
+<polyline points="1454.4774880146908,1286.9319277020127 1470,1280 1454.4774880146908,1273.0680722979873" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<rect x="1272" y="1239" width="136" height="28" fill="white"/>
+<text x="1340" y="1253.0" fill="#000000" font-family="Arial, sans-serif" font-size="28" font-weight="400" text-anchor="middle" dominant-baseline="central">«include»</text>
+<polyline points="1125,1400 1280,1400 1280,1460 1470,1460" fill="none" stroke="#000000" stroke-width="3" stroke-dasharray="13 9"/>
+<polyline points="1454.4774880146908,1466.9319277020127 1470,1460 1454.4774880146908,1453.0680722979873" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<rect x="1272" y="1419" width="136" height="28" fill="white"/>
+<text x="1340" y="1433.0" fill="#000000" font-family="Arial, sans-serif" font-size="28" font-weight="400" text-anchor="middle" dominant-baseline="central">«include»</text>
+<polyline points="1470,1740 1230,2010" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1470,1930 1230,2010" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1470,2120 1230,2010" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1470,2310 1230,2010" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1470,2500 1230,2010" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1470,2690 1230,2010" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1470,2880 1230,2010" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1230,2010 1125,2010" fill="none" stroke="#000000" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="1125,2010 1168.8282691349907,1990.4274982531406 1168.8282691349907,2029.5725017468594" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="2050" viewBox="0 0 1500 2050">
+<title>C4 – контейнери Modelynx</title>
+<rect width="100%" height="100%" fill="white"/>
+<circle cx="440" cy="75" r="45" fill="white" stroke="black" stroke-width="3"/>
+<rect x="290" y="135" width="300" height="150" rx="45" fill="white" stroke="black" stroke-width="3"/>
+<text x="440" y="195.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="black">Користувач</text>
+<text x="440" y="250.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="black">[Person]</text>
+<rect x="70" y="350" width="1360" height="1630" rx="48" fill="none" stroke="black" stroke-width="2" stroke-dasharray="10 8"/>
+<text x="149.9296875" y="393.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="28" font-weight="400" fill="black">Modelynx</text>
+<rect x="190" y="460" width="500" height="250" rx="25" fill="white" stroke="black" stroke-width="3"/>
+<text x="440.0" y="515.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="black">WebApp</text>
+<text x="440.0" y="560.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="black">[Container: Vite / Node.js]</text>
+<text x="440.0" y="626.25" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">Надає клієнтську частину</text>
+<text x="440.0" y="663.75" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">в локальному середовищі.</text>
+<rect x="190" y="980" width="500" height="250" rx="25" fill="white" stroke="black" stroke-width="3"/>
+<text x="440.0" y="1035.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="black">Single-Page App</text>
+<text x="440.0" y="1080.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="black">[Container: React 18]</text>
+<text x="440.0" y="1146.25" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">Інтерфейс та UML-редактор</text>
+<text x="440.0" y="1183.75" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">у браузері користувача.</text>
+<path d="M 900 990 L 900 1200 A 250.0 30 0 0 0 1400 1200 L 1400 990 Z" fill="white" stroke="black" stroke-width="3"/>
+<ellipse cx="1150.0" cy="990" rx="250.0" ry="30" fill="white" stroke="black" stroke-width="3"/>
+<text x="1150.0" y="1035.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="black">localStorage</text>
+<text x="1150.0" y="1080.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="black">[Data Store: браузер]</text>
+<text x="1150.0" y="1146.25" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">Зберігає локальну чернетку</text>
+<text x="1150.0" y="1183.75" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">для відновлення роботи.</text>
+<rect x="190" y="1580" width="500" height="250" rx="25" fill="white" stroke="black" stroke-width="3"/>
+<text x="440.0" y="1635.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="black">Web API App</text>
+<text x="440.0" y="1680.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="black">[Container: Node.js / Express]</text>
+<text x="440.0" y="1746.25" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">Авторизація користувачів</text>
+<text x="440.0" y="1783.75" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">та робота з діаграмами.</text>
+<path d="M 900 1590 L 900 1800 A 250.0 30 0 0 0 1400 1800 L 1400 1590 Z" fill="white" stroke="black" stroke-width="3"/>
+<ellipse cx="1150.0" cy="1590" rx="250.0" ry="30" fill="white" stroke="black" stroke-width="3"/>
+<text x="1150.0" y="1635.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="black">База даних</text>
+<text x="1150.0" y="1680.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="black">[Container: PostgreSQL]</text>
+<text x="1150.0" y="1746.25" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">Зберігає користувачів, сесії</text>
+<text x="1150.0" y="1783.75" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">та діаграми (JSONB).</text>
+<polyline points="440,285 440,460" fill="none" stroke="black" stroke-width="3" stroke-dasharray="10 8"/>
+<polygon points="440,460 432.25255139186817,442.65131013406614 447.74744860813183,442.65131013406614" fill="black"/>
+<rect x="295.640625" y="335.25" width="288.71875" height="79.5" fill="white"/>
+<text x="440" y="358.125" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="27" font-weight="400" fill="black">Відкриває застосунок</text>
+<text x="440" y="391.875" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="27" font-weight="400" fill="black">[HTTP]</text>
+<polyline points="440,710 440,980" fill="none" stroke="black" stroke-width="3" stroke-dasharray="10 8"/>
+<polygon points="440,980 432.25255139186817,962.6513101340662 447.74744860813183,962.6513101340662" fill="black"/>
+<rect x="236.40625" y="804.0" width="407.1875" height="82.0" fill="white"/>
+<text x="440" y="827.5" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="28" font-weight="400" fill="black">Доставляє клієнтську частину</text>
+<text x="440" y="862.5" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="28" font-weight="400" fill="black">[HTTP / статичні ресурси]</text>
+<polyline points="690,1105 900,1105" fill="none" stroke="black" stroke-width="3" stroke-dasharray="10 8"/>
+<polygon points="900,1105 882.6513101340662,1112.747448608132 882.6513101340662,1097.252551391868" fill="black"/>
+<rect x="715.328125" y="1015.25" width="159.34375" height="69.5" fill="white"/>
+<text x="795" y="1035.625" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="23" font-weight="400" fill="black">Чернетка</text>
+<text x="795" y="1064.375" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="23" font-weight="400" fill="black">[Browser API]</text>
+<polyline points="440,1230 440,1580" fill="none" stroke="black" stroke-width="3" stroke-dasharray="10 8"/>
+<polygon points="440,1580 432.25255139186817,1562.651310134066 447.74744860813183,1562.651310134066" fill="black"/>
+<rect x="275.140625" y="1357.75" width="329.71875" height="84.5" fill="white"/>
+<text x="440" y="1381.875" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="29" font-weight="400" fill="black">Викликає API</text>
+<text x="440" y="1418.125" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="29" font-weight="400" fill="black">[HTTP / JSON + cookie]</text>
+<polyline points="690,1705 900,1705" fill="none" stroke="black" stroke-width="3" stroke-dasharray="10 8"/>
+<polygon points="900,1705 882.6513101340662,1712.747448608132 882.6513101340662,1697.252551391868" fill="black"/>
+<rect x="700.796875" y="1615.25" width="188.40625" height="69.5" fill="white"/>
+<text x="795" y="1635.625" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="23" font-weight="400" fill="black">Читання / запис</text>
+<text x="795" y="1664.375" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="23" font-weight="400" fill="black">[Prisma / SQL]</text>
+</svg>

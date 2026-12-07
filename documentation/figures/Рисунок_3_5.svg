@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="2600" viewBox="0 0 1900 2600">
+<title>Оновлення серверної діаграми – діаграма діяльності UML</title>
+<rect width="100%" height="100%" fill="white"/>
+<rect x="20" y="20" width="1860" height="2560" fill="none" stroke="black" stroke-width="3"/>
+<polyline points="650,20 650,2580" fill="none" stroke="black" stroke-width="3"/>
+<polyline points="20,90 1880,90" fill="none" stroke="black" stroke-width="3"/>
+<text x="325" y="55.0" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="black">Клієнт</text>
+<text x="1265" y="55.0" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="black">Сервер</text>
+<circle cx="325" cy="145" r="19" fill="black" stroke="black" stroke-width="3"/>
+<rect x="70.0" y="237.5" width="510" height="145" rx="28" fill="white" stroke="black" stroke-width="3"/>
+<text x="325" y="287.5" font-family="Arial, sans-serif" font-size="36" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="black">Зняти стан і спробувати</text>
+<text x="325" y="332.5" font-family="Arial, sans-serif" font-size="36" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="black">записати локальну чернетку</text>
+<rect x="70.0" y="495.0" width="510" height="150" rx="28" fill="white" stroke="black" stroke-width="3"/>
+<text x="325" y="545.0" font-family="Arial, sans-serif" font-size="40" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="black">Надіслати PUT із даними</text>
+<text x="325" y="595.0" font-family="Arial, sans-serif" font-size="40" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="black">та expectedUpdatedAt</text>
+<rect x="790.0" y="495.0" width="620" height="150" rx="28" fill="white" stroke="black" stroke-width="3"/>
+<text x="1100" y="545.0" font-family="Arial, sans-serif" font-size="40" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="black">Отримати PUT після перевірки</text>
+<text x="1100" y="595.0" font-family="Arial, sans-serif" font-size="40" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="black">сесії, власника й даних</text>
+<polygon points="1100,755.0 1260.0,840 1100,925.0 940.0,840" fill="white" stroke="black" stroke-width="3"/>
+<text x="1100" y="818.75" font-family="Arial, sans-serif" font-size="34" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="black">Версія</text>
+<text x="1100" y="861.25" font-family="Arial, sans-serif" font-size="34" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="black">допустима?</text>
+<rect x="1400.0" y="670.0" width="420" height="140" rx="28" fill="white" stroke="black" stroke-width="3"/>
+<text x="1610" y="716.875" font-family="Arial, sans-serif" font-size="37" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="black">Повернути 428</text>
+<text x="1610" y="763.125" font-family="Arial, sans-serif" font-size="37" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="black">VERSION_REQUIRED</text>
+<rect x="1400.0" y="910.0" width="420" height="140" rx="28" fill="white" stroke="black" stroke-width="3"/>
+<text x="1610" y="955.0" font-family="Arial, sans-serif" font-size="40" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="black">Повернути 400:</text>
+<text x="1610" y="1005.0" font-family="Arial, sans-serif" font-size="40" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="black">некоректна версія</text>
+<rect x="775.0" y="1075.0" width="650" height="170" rx="28" fill="white" stroke="black" stroke-width="3"/>
+<text x="1100" y="1135.0" font-family="Arial, sans-serif" font-size="40" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="black">Атомарно оновити запис</text>
+<text x="1100" y="1185.0" font-family="Arial, sans-serif" font-size="40" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="black">за id, userId та updatedAt</text>
+<polygon points="1100,1375.0 1270.0,1460 1100,1545.0 930.0,1460" fill="white" stroke="black" stroke-width="3"/>
+<text x="1100" y="1438.75" font-family="Arial, sans-serif" font-size="34" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="black">Оновлено</text>
+<text x="1100" y="1481.25" font-family="Arial, sans-serif" font-size="34" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="black">один рядок?</text>
+<rect x="1400.0" y="1390.0" width="420" height="140" rx="28" fill="white" stroke="black" stroke-width="3"/>
+<text x="1610" y="1436.25" font-family="Arial, sans-serif" font-size="38" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="black">Повернути 409</text>
+<text x="1610" y="1483.75" font-family="Arial, sans-serif" font-size="38" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="black">VERSION_CONFLICT</text>
+<rect x="775.0" y="1695.0" width="650" height="170" rx="28" fill="white" stroke="black" stroke-width="3"/>
+<text x="1100" y="1755.0" font-family="Arial, sans-serif" font-size="40" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="black">Прочитати оновлений запис;</text>
+<text x="1100" y="1805.0" font-family="Arial, sans-serif" font-size="40" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="black">повернути новий updatedAt</text>
+<rect x="70.0" y="1695.0" width="510" height="170" rx="28" fill="white" stroke="black" stroke-width="3"/>
+<text x="325" y="1756.25" font-family="Arial, sans-serif" font-size="38" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="black">Оновити стан редактора;</text>
+<text x="325" y="1803.75" font-family="Arial, sans-serif" font-size="38" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="black">видалити власну чернетку</text>
+<circle cx="325" cy="2060" r="25" fill="white" stroke="black" stroke-width="3"/>
+<circle cx="325" cy="2060" r="15" fill="black"/>
+<polygon points="1680,2240.0 1720.0,2280 1680,2320.0 1640.0,2280" fill="white" stroke="black" stroke-width="3"/>
+<rect x="70.0" y="2195.0" width="510" height="170" rx="28" fill="white" stroke="black" stroke-width="3"/>
+<text x="325" y="2231.25" font-family="Arial, sans-serif" font-size="39" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="black">Показати помилку;</text>
+<text x="325" y="2280.0" font-family="Arial, sans-serif" font-size="39" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="black">залишити поточну роботу</text>
+<text x="325" y="2328.75" font-family="Arial, sans-serif" font-size="39" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="black">доступною в редакторі</text>
+<circle cx="325" cy="2510" r="25" fill="white" stroke="black" stroke-width="3"/>
+<circle cx="325" cy="2510" r="15" fill="black"/>
+<polyline points="325,164 325,237.5" fill="none" stroke="black" stroke-width="3"/>
+<polyline points="316.3006893177754,219.49105795294645 325,237.5 333.6993106822246,219.49105795294645" fill="none" stroke="black" stroke-width="3"/>
+<polyline points="325,382.5 325,495" fill="none" stroke="black" stroke-width="3"/>
+<polyline points="316.3006893177754,476.99105795294645 325,495 333.6993106822246,476.99105795294645" fill="none" stroke="black" stroke-width="3"/>
+<polyline points="580,570 790,570" fill="none" stroke="black" stroke-width="3"/>
+<polyline points="771.9910579529464,578.6993106822246 790,570 771.9910579529464,561.3006893177754" fill="none" stroke="black" stroke-width="3"/>
+<polyline points="1100,645 1100,755" fill="none" stroke="black" stroke-width="3"/>
+<polyline points="1091.3006893177753,736.9910579529464 1100,755 1108.6993106822247,736.9910579529464" fill="none" stroke="black" stroke-width="3"/>
+<polyline points="1180,797.5 1310,797.5 1310,740 1400,740" fill="none" stroke="black" stroke-width="3"/>
+<polyline points="1381.9910579529464,748.6993106822246 1400,740 1381.9910579529464,731.3006893177754" fill="none" stroke="black" stroke-width="3"/>
+<rect x="1210.890625" y="668" width="158.21875" height="44" fill="white"/>
+<text x="1290" y="690.0" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="black">[відсутня]</text>
+<polyline points="1260,840 1350,840 1350,980 1400,980" fill="none" stroke="black" stroke-width="3"/>
+<polyline points="1381.9910579529464,988.6993106822246 1400,980 1381.9910579529464,971.3006893177754" fill="none" stroke="black" stroke-width="3"/>
+<rect x="1209.2578125" y="858" width="201.484375" height="44" fill="white"/>
+<text x="1310" y="880.0" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="black">[некоректна]</text>
+<polyline points="1100,925 1100,1075" fill="none" stroke="black" stroke-width="3"/>
+<polyline points="1091.3006893177753,1056.9910579529464 1100,1075 1108.6993106822247,1056.9910579529464" fill="none" stroke="black" stroke-width="3"/>
+<rect x="1016.9921875" y="978" width="166.015625" height="44" fill="white"/>
+<text x="1100" y="1000.0" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="black">[коректна]</text>
+<polyline points="1100,1245 1100,1375" fill="none" stroke="black" stroke-width="3"/>
+<polyline points="1091.3006893177753,1356.9910579529464 1100,1375 1108.6993106822247,1356.9910579529464" fill="none" stroke="black" stroke-width="3"/>
+<polyline points="1270,1460 1400,1460" fill="none" stroke="black" stroke-width="3"/>
+<polyline points="1381.9910579529464,1468.6993106822247 1400,1460 1381.9910579529464,1451.3006893177753" fill="none" stroke="black" stroke-width="3"/>
+<rect x="1305.71875" y="1398" width="58.5625" height="44" fill="white"/>
+<text x="1335" y="1420.0" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="black">[ні]</text>
+<polyline points="1100,1545 1100,1695" fill="none" stroke="black" stroke-width="3"/>
+<polyline points="1091.3006893177753,1676.9910579529464 1100,1695 1108.6993106822247,1676.9910579529464" fill="none" stroke="black" stroke-width="3"/>
+<rect x="1060.0625" y="1598" width="79.875" height="44" fill="white"/>
+<text x="1100" y="1620.0" font-family="Arial, sans-serif" font-size="32" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="black">[так]</text>
+<polyline points="775,1780 580,1780" fill="none" stroke="black" stroke-width="3"/>
+<polyline points="598.0089420470536,1771.3006893177753 580,1780 598.0089420470536,1788.6993106822247" fill="none" stroke="black" stroke-width="3"/>
+<polyline points="325,1865 325,2035" fill="none" stroke="black" stroke-width="3"/>
+<polyline points="316.3006893177754,2016.9910579529464 325,2035 333.6993106822246,2016.9910579529464" fill="none" stroke="black" stroke-width="3"/>
+<polyline points="1820,740 1870,740 1870,2190 1680,2190 1680,2240" fill="none" stroke="black" stroke-width="3"/>
+<polyline points="1671.3006893177753,2221.9910579529464 1680,2240 1688.6993106822247,2221.9910579529464" fill="none" stroke="black" stroke-width="3"/>
+<polyline points="1820,980 1845,980 1845,2280 1720,2280" fill="none" stroke="black" stroke-width="3"/>
+<polyline points="1738.0089420470536,2271.3006893177753 1720,2280 1738.0089420470536,2288.6993106822247" fill="none" stroke="black" stroke-width="3"/>
+<polyline points="1820,1460 1825,1460 1825,2370 1680,2370 1680,2320" fill="none" stroke="black" stroke-width="3"/>
+<polyline points="1688.6993106822247,2338.0089420470536 1680,2320 1671.3006893177753,2338.0089420470536" fill="none" stroke="black" stroke-width="3"/>
+<polyline points="1640,2280 580,2280" fill="none" stroke="black" stroke-width="3"/>
+<polyline points="598.0089420470536,2271.3006893177753 580,2280 598.0089420470536,2288.6993106822247" fill="none" stroke="black" stroke-width="3"/>
+<polyline points="325,2365 325,2485" fill="none" stroke="black" stroke-width="3"/>
+<polyline points="316.3006893177754,2466.9910579529464 325,2485 333.6993106822246,2466.9910579529464" fill="none" stroke="black" stroke-width="3"/>
+</svg>

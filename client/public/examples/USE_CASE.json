@@ -1,0 +1,147 @@
+{
+  "format": "modelynx",
+  "version": 1,
+  "title": "Modelynx: можливості користувача",
+  "type": "USE_CASE",
+  "data": {
+    "nodes": [
+      {
+        "x": 300,
+        "y": 40,
+        "id": "system",
+        "type": "systemBoundary",
+        "title": "Modelynx",
+        "width": 1160,
+        "height": 820,
+        "methods": [],
+        "attributes": []
+      },
+      {
+        "x": 40,
+        "y": 320,
+        "id": "user",
+        "type": "actor",
+        "title": "Авторизований користувач",
+        "width": 200,
+        "height": 250,
+        "methods": [],
+        "attributes": []
+      },
+      {
+        "x": 420,
+        "y": 80,
+        "id": "new",
+        "type": "usecase",
+        "title": "Створити діаграму",
+        "width": 260,
+        "height": 100,
+        "methods": [],
+        "attributes": []
+      },
+      {
+        "x": 680,
+        "y": 220,
+        "id": "open",
+        "type": "usecase",
+        "title": "Відкрити діаграму",
+        "width": 260,
+        "height": 100,
+        "methods": [],
+        "attributes": []
+      },
+      {
+        "x": 680,
+        "y": 560,
+        "id": "save",
+        "type": "usecase",
+        "title": "Зберегти діаграму",
+        "width": 260,
+        "height": 100,
+        "methods": [],
+        "attributes": []
+      },
+      {
+        "x": 420,
+        "y": 700,
+        "id": "export",
+        "type": "usecase",
+        "title": "Експортувати SVG / PNG",
+        "width": 260,
+        "height": 100,
+        "methods": [],
+        "attributes": []
+      },
+      {
+        "x": 1060,
+        "y": 560,
+        "id": "validate",
+        "type": "usecase",
+        "title": "Перевірити дані",
+        "width": 260,
+        "height": 100,
+        "methods": [],
+        "attributes": []
+      },
+      {
+        "x": 820,
+        "y": 390,
+        "id": "edit",
+        "type": "usecase",
+        "title": "Редагувати діаграму",
+        "width": 260,
+        "height": 100,
+        "methods": [],
+        "attributes": []
+      }
+    ],
+    "connections": [
+      {
+        "id": "actor-new",
+        "toId": "new",
+        "type": "association",
+        "label": "",
+        "fromId": "user",
+        "routing": "straight"
+      },
+      {
+        "id": "actor-open",
+        "toId": "open",
+        "type": "association",
+        "label": "",
+        "fromId": "user",
+        "routing": "straight"
+      },
+      {
+        "id": "actor-edit",
+        "toId": "edit",
+        "type": "association",
+        "label": "",
+        "fromId": "user",
+        "routing": "straight"
+      },
+      {
+        "id": "actor-save",
+        "toId": "save",
+        "type": "association",
+        "label": "",
+        "fromId": "user",
+        "routing": "straight"
+      },
+      {
+        "id": "actor-export",
+        "toId": "export",
+        "type": "association",
+        "label": "",
+        "fromId": "user",
+        "routing": "straight"
+      },
+      {
+        "id": "save-check",
+        "toId": "validate",
+        "type": "include",
+        "label": "",
+        "fromId": "save"
+      }
+    ]
+  }
+}

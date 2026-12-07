@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1150" viewBox="0 0 1500 1150">
+<title>C4 – контекст Modelynx</title>
+<rect width="100%" height="100%" fill="white"/>
+<circle cx="370" cy="135" r="45" fill="white" stroke="black" stroke-width="3"/>
+<rect x="220" y="195" width="300" height="150" rx="45" fill="white" stroke="black" stroke-width="3"/>
+<text x="370" y="255.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="black">Гість</text>
+<text x="370" y="310.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="black">[Person]</text>
+<circle cx="1130" cy="135" r="45" fill="white" stroke="black" stroke-width="3"/>
+<rect x="980" y="195" width="300" height="150" rx="45" fill="white" stroke="black" stroke-width="3"/>
+<text x="1130" y="236.25" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="black">Авторизований</text>
+<text x="1130" y="273.75" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="black">користувач</text>
+<text x="1130" y="310.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="black">[Person]</text>
+<rect x="180" y="660" width="1140" height="300" rx="25" fill="white" stroke="black" stroke-width="3"/>
+<text x="750.0" y="715.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="black">Modelynx</text>
+<text x="750.0" y="760.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="black">[Software System]</text>
+<text x="750.0" y="851.25" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">Вебзастосунок для створення, редагування</text>
+<text x="750.0" y="888.75" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">та збереження UML-діаграм.</text>
+<polyline points="370,345 370,660" fill="none" stroke="black" stroke-width="3" stroke-dasharray="10 8"/>
+<polygon points="370,660 362.25255139186817,642.6513101340662 377.74744860813183,642.6513101340662" fill="black"/>
+<rect x="189.1640625" y="451.5" width="361.671875" height="87.0" fill="white"/>
+<text x="370" y="476.25" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">Переглядає сайт,</text>
+<text x="370" y="513.75" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">реєструється та входить</text>
+<polyline points="1130,345 1130,660" fill="none" stroke="black" stroke-width="3" stroke-dasharray="10 8"/>
+<polygon points="1130,660 1122.252551391868,642.6513101340662 1137.747448608132,642.6513101340662" fill="black"/>
+<rect x="931.0625" y="451.5" width="397.875" height="87.0" fill="white"/>
+<text x="1130" y="476.25" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">Створює, редагує</text>
+<text x="1130" y="513.75" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">та зберігає власні діаграми</text>
+</svg>

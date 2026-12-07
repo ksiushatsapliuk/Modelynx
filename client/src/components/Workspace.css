@@ -1,0 +1,176 @@
+:root {
+  --work-nav-height: 65px;
+}
+.work-header {
+  min-height: var(--work-nav-height);
+  height: var(--work-nav-height);
+  background: #0b080f;
+  color: #e8dfef;
+  border-bottom: 1px solid #a67cbd24;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 35px;
+  padding: 0 32px;
+  position: relative;
+  z-index: 30;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+.work-header a {
+  text-decoration: none;
+}
+.work-header button {
+  cursor: pointer;
+}
+.work-header :is(a, button):focus-visible {
+  outline: 2px solid #c8a3e9;
+  outline-offset: 4px;
+}
+.work-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 21px;
+  font-weight: 650;
+  letter-spacing: -0.7px;
+}
+.work-brand svg {
+  width: 30px;
+  height: 30px;
+  color: #c8ade8;
+}
+.work-nav {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  height: 100%;
+}
+.work-nav a {
+  border: 1px solid transparent;
+  border-radius: 6px;
+  padding: 9px 14px;
+  font-size: 11px;
+  color: #a997b5;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+.work-nav a:hover {
+  color: #ecdef7;
+  background: #ac78d10c;
+}
+.work-nav a[aria-current='page'] {
+  color: #e5cef6;
+  background: #b17bdd13;
+  border-color: #a170c32e;
+}
+.work-nav a > span {
+  color: #a783be;
+  padding-left: 8px;
+}
+.work-account {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  font-size: 11px;
+}
+.work-avatar {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 29px;
+  height: 29px;
+  background: linear-gradient(135deg, #382143, #1a1223);
+  border: 1px solid #ab7dcc38;
+  border-radius: 50%;
+  color: #cbb0de;
+  font-size: 11px;
+}
+.work-email {
+  max-width: 210px;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+  font-size: 10px;
+  color: #9986a6;
+}
+.work-account button {
+  color: #bda5ce;
+  padding: 8px 10px;
+  border-left: 1px solid #b78bd321;
+}
+.work-account button:hover {
+  color: #f0d9ff;
+}
+.work-account button:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+.work-logout-error {
+  position: absolute;
+  right: 22px;
+  top: calc(100% + 8px);
+  max-width: 310px;
+  padding: 12px;
+  border: 1px solid #ad617c70;
+  background: #29121e;
+  border-radius: 7px;
+  font-size: 12px;
+  color: #eeb8ca;
+}
+@media (max-width: 1000px) {
+  .work-header {
+    padding: 0 22px;
+    gap: 20px;
+  }
+  .work-email {
+    display: none;
+  }
+}
+@media (max-width: 640px) {
+  :root {
+    --work-nav-height: 108px;
+  }
+  .work-header {
+    grid-template-columns: 1fr auto;
+    grid-template-rows: 57px 50px;
+    gap: 0 12px;
+    padding: 0 18px;
+  }
+  .work-brand {
+    font-size: 21px;
+  }
+  .work-account {
+    grid-column: 2;
+    grid-row: 1;
+    gap: 7px;
+  }
+  .work-nav {
+    grid-row: 2;
+    grid-column: 1 / -1;
+    align-items: center;
+    gap: 6px;
+  }
+  .work-nav a {
+    flex: 1;
+    text-align: center;
+    font-size: 12px;
+    padding: 8px 10px;
+  }
+  .work-account button {
+    font-size: 11px;
+  }
+  .work-brand svg {
+    width: 28px;
+    height: 28px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .work-header * {
+    transition: none !important;
+  }
+}
+.editor-focusable-node:focus-visible {
+  outline: 2px dashed #d8b4fe;
+  outline-offset: 6px;
+}

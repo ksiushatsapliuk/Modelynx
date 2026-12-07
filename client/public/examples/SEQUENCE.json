@@ -1,0 +1,162 @@
+{
+  "format": "modelynx",
+  "version": 1,
+  "title": "Modelynx: збереження та експорт",
+  "type": "SEQUENCE",
+  "data": {
+    "nodes": [
+      {
+        "x": 40,
+        "y": 40,
+        "id": "user",
+        "type": "actor",
+        "title": "Користувач",
+        "width": 140,
+        "height": 780,
+        "methods": [],
+        "attributes": []
+      },
+      {
+        "x": 330,
+        "y": 40,
+        "id": "client",
+        "type": "lifeline",
+        "title": "React-клієнт",
+        "width": 190,
+        "height": 780,
+        "methods": [],
+        "attributes": [],
+        "activations": [
+          {
+            "endStep": 8,
+            "startStep": 1
+          },
+          {
+            "endStep": 13,
+            "startStep": 10
+          }
+        ]
+      },
+      {
+        "x": 720,
+        "y": 40,
+        "id": "api",
+        "type": "lifeline",
+        "title": "Express API",
+        "width": 190,
+        "height": 780,
+        "methods": [],
+        "attributes": [],
+        "activations": [
+          {
+            "endStep": 7,
+            "startStep": 2
+          },
+          {
+            "endStep": 5,
+            "startStep": 3
+          }
+        ]
+      },
+      {
+        "x": 1100,
+        "y": 40,
+        "id": "db",
+        "type": "lifeline",
+        "title": "PostgreSQL",
+        "width": 190,
+        "height": 780,
+        "methods": [],
+        "attributes": [],
+        "activations": [
+          {
+            "endStep": 6,
+            "startStep": 5
+          }
+        ]
+      }
+    ],
+    "connections": [
+      {
+        "id": "request",
+        "step": 1,
+        "toId": "client",
+        "type": "message",
+        "label": "Зберегти діаграму",
+        "fromId": "user"
+      },
+      {
+        "id": "post",
+        "step": 2,
+        "toId": "api",
+        "type": "message",
+        "label": "POST /api/diagrams",
+        "fromId": "client"
+      },
+      {
+        "id": "validate",
+        "step": 3,
+        "toId": "api",
+        "type": "message",
+        "label": "Перевірити дані",
+        "fromId": "api"
+      },
+      {
+        "id": "insert",
+        "step": 5,
+        "toId": "db",
+        "type": "message",
+        "label": "Створити запис Diagram",
+        "fromId": "api"
+      },
+      {
+        "id": "stored",
+        "step": 6,
+        "toId": "api",
+        "type": "return",
+        "label": "Запис збережено",
+        "fromId": "db"
+      },
+      {
+        "id": "response",
+        "step": 7,
+        "toId": "client",
+        "type": "return",
+        "label": "201 Created, id",
+        "fromId": "api"
+      },
+      {
+        "id": "saved",
+        "step": 8,
+        "toId": "user",
+        "type": "return",
+        "label": "Збережено на сервері",
+        "fromId": "client"
+      },
+      {
+        "id": "export",
+        "step": 10,
+        "toId": "client",
+        "type": "message",
+        "label": "Експортувати SVG",
+        "fromId": "user"
+      },
+      {
+        "id": "svg",
+        "step": 11,
+        "toId": "client",
+        "type": "message",
+        "label": "Побудувати SVG",
+        "fromId": "client"
+      },
+      {
+        "id": "download",
+        "step": 13,
+        "toId": "user",
+        "type": "return",
+        "label": "Завантажити файл",
+        "fromId": "client"
+      }
+    ]
+  }
+}

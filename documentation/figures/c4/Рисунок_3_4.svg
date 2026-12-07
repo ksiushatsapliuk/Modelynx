@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3896" height="3820" viewBox="0 0 3896 3820">
+<title>C4 – деталізація Modelynx у композиції початкового рисунка 3.4</title>
+<rect width="100%" height="100%" fill="white"/>
+<rect x="28" y="416" width="3840" height="1272" rx="48" fill="none" stroke="black" stroke-width="2" stroke-dasharray="10 8"/>
+<text x="288.5390625" y="459.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="28" font-weight="400" fill="black">Single-Page App [Container: React 18]</text>
+<rect x="764" y="820" width="2328" height="768" rx="48" fill="none" stroke="black" stroke-width="2" stroke-dasharray="10 8"/>
+<text x="957.8671875" y="863.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="28" font-weight="400" fill="black">Робоча область редактора</text>
+<rect x="3136" y="704" width="680" height="884" rx="48" fill="none" stroke="black" stroke-width="2" stroke-dasharray="10 8"/>
+<text x="3235.0390625" y="747.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="28" font-weight="400" fill="black">Авторизація</text>
+<rect x="908" y="1820" width="1688" height="1584" rx="48" fill="none" stroke="black" stroke-width="2" stroke-dasharray="10 8"/>
+<text x="928.0" y="1863.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="28" font-weight="400" fill="black"></text>
+<text x="2299.8515625" y="1863.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="28" font-weight="400" fill="black">Web API App [Container: Node.js / Express]</text>
+<rect x="1424" y="28" width="520" height="232" rx="25" fill="white" stroke="black" stroke-width="3"/>
+<text x="1684.0" y="83.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="black">WebApp</text>
+<text x="1684.0" y="128.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="black">[Container: Vite / Node.js]</text>
+<text x="1684.0" y="185.25" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">Надає статичні ресурси</text>
+<text x="1684.0" y="222.75" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">клієнтської частини (React SPA).</text>
+<rect x="1424" y="468" width="520" height="232" rx="25" fill="white" stroke="black" stroke-width="3"/>
+<text x="1684.0" y="523.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="black">App / Router</text>
+<text x="1684.0" y="568.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="black">[Component: React Router]</text>
+<text x="1684.0" y="625.25" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">Маршрутизація сторінок</text>
+<text x="1684.0" y="662.75" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">та глобальний AuthProvider.</text>
+<rect x="132" y="832" width="516" height="232" rx="25" fill="white" stroke="black" stroke-width="3"/>
+<text x="390.0" y="887.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="black">DiagramsPage</text>
+<text x="390.0" y="932.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="black">[Component: React]</text>
+<text x="390.0" y="989.25" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">Перелік власних діаграм,</text>
+<text x="390.0" y="1026.75" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">пошук і відкриття в редакторі.</text>
+<rect x="1424" y="896" width="520" height="232" rx="25" fill="white" stroke="black" stroke-width="3"/>
+<text x="1684.0" y="951.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="black">EditorPage</text>
+<text x="1684.0" y="996.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="black">[Component: React]</text>
+<text x="1684.0" y="1053.25" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">Координує роботу редактора.</text>
+<text x="1684.0" y="1090.75" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">DiagramContext + useReducer.</text>
+<rect x="3220" y="832" width="516" height="232" rx="25" fill="white" stroke="black" stroke-width="3"/>
+<text x="3478.0" y="887.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="black">LoginPage / RegisterPage</text>
+<text x="3478.0" y="932.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="black">[Component: React]</text>
+<text x="3478.0" y="989.25" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">Сторінки входу</text>
+<text x="3478.0" y="1026.75" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">та реєстрації користувача.</text>
+<rect x="840" y="1288" width="520" height="232" rx="25" fill="white" stroke="black" stroke-width="3"/>
+<text x="1100.0" y="1343.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="black">DiagramCanvas</text>
+<text x="1100.0" y="1388.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="black">[Component: React / SVG]</text>
+<text x="1100.0" y="1445.25" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">Відображення та редагування</text>
+<text x="1100.0" y="1482.75" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">елементів на полотні.</text>
+<rect x="1424" y="1288" width="520" height="232" rx="25" fill="white" stroke="black" stroke-width="3"/>
+<text x="1684.0" y="1343.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="black">ToolbarPanel</text>
+<text x="1684.0" y="1388.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="black">[Component: React]</text>
+<text x="1684.0" y="1445.25" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">Палітра елементів</text>
+<text x="1684.0" y="1482.75" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">та інструментів редактора.</text>
+<rect x="2024" y="1288" width="520" height="232" rx="25" fill="white" stroke="black" stroke-width="3"/>
+<text x="2284.0" y="1343.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="black">PropertiesPanel</text>
+<text x="2284.0" y="1388.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="black">[Component: React]</text>
+<text x="2284.0" y="1445.25" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">Редагування властивостей</text>
+<text x="2284.0" y="1482.75" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">елементів і зв’язків.</text>
+<path d="M 2636 1270 L 2636 1490 A 190.0 30 0 0 0 3016 1490 L 3016 1270 Z" fill="white" stroke="black" stroke-width="3"/>
+<ellipse cx="2826.0" cy="1270" rx="190.0" ry="30" fill="white" stroke="black" stroke-width="3"/>
+<text x="2826.0" y="1315.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="black">localStorage</text>
+<text x="2826.0" y="1360.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="black">[Data Store: браузер]</text>
+<text x="2826.0" y="1431.875" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="29" font-weight="400" fill="black">Локальна чернетка</text>
+<text x="2826.0" y="1468.125" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="29" font-weight="400" fill="black">для відновлення роботи.</text>
+<rect x="3220" y="1220" width="516" height="236" rx="25" fill="white" stroke="black" stroke-width="3"/>
+<text x="3478.0" y="1275.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="black">AuthContext / AuthProvider</text>
+<text x="3478.0" y="1320.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="black">[Component: React Context]</text>
+<text x="3478.0" y="1379.25" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">Поточний користувач</text>
+<text x="3478.0" y="1416.75" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">та запити авторизації.</text>
+<rect x="1116" y="1948" width="520" height="232" rx="25" fill="white" stroke="black" stroke-width="3"/>
+<text x="1376.0" y="2003.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="black">API Router / Middleware</text>
+<text x="1376.0" y="2048.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="black">[Component: Express Router]</text>
+<text x="1376.0" y="2105.25" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">Маршрутизація запитів,</text>
+<text x="1376.0" y="2142.75" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">перевірка JWT і чинності сесії.</text>
+<rect x="1116" y="2340" width="520" height="232" rx="25" fill="white" stroke="black" stroke-width="3"/>
+<text x="1376.0" y="2395.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="black">Diagram Controller</text>
+<text x="1376.0" y="2440.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="black">[Component: Node.js]</text>
+<text x="1376.0" y="2497.25" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">CRUD власних діаграм,</text>
+<text x="1376.0" y="2534.75" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">права доступу та контроль версії.</text>
+<rect x="1844" y="2340" width="520" height="232" rx="25" fill="white" stroke="black" stroke-width="3"/>
+<text x="2104.0" y="2395.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="black">Auth Controller</text>
+<text x="2104.0" y="2440.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="black">[Component: Node.js]</text>
+<text x="2104.0" y="2497.25" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">Вхід, реєстрація, вихід.</text>
+<text x="2104.0" y="2534.75" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">Хешування пароля, JWT, сесії.</text>
+<rect x="1116" y="2728" width="520" height="232" rx="25" fill="white" stroke="black" stroke-width="3"/>
+<text x="1376.0" y="2783.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="black">Diagram Validation</text>
+<text x="1376.0" y="2828.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="black">[Component: JavaScript]</text>
+<text x="1376.0" y="2885.25" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">Перевірка структури діаграми</text>
+<text x="1376.0" y="2922.75" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">та допустимості UML-зв’язків.</text>
+<rect x="1844" y="2728" width="520" height="232" rx="25" fill="white" stroke="black" stroke-width="3"/>
+<text x="2104.0" y="2783.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="black">Auth Validation</text>
+<text x="2104.0" y="2828.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="black">[Component: JavaScript]</text>
+<text x="2104.0" y="2885.25" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">Перевірка email, пароля</text>
+<text x="2104.0" y="2922.75" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">та підтвердження пароля.</text>
+<rect x="1456" y="3116" width="520" height="232" rx="25" fill="white" stroke="black" stroke-width="3"/>
+<text x="1716.0" y="3171.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="black">Prisma Client / DB Access</text>
+<text x="1716.0" y="3216.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="black">[Component: ORM]</text>
+<text x="1716.0" y="3273.25" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">Запити та транзакції</text>
+<text x="1716.0" y="3310.75" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">для доступу до PostgreSQL.</text>
+<path d="M 1520 3542 L 1520 3758 A 194.0 30 0 0 0 1908 3758 L 1908 3542 Z" fill="white" stroke="black" stroke-width="3"/>
+<ellipse cx="1714.0" cy="3542" rx="194.0" ry="30" fill="white" stroke="black" stroke-width="3"/>
+<text x="1714.0" y="3587.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="black">База даних</text>
+<text x="1714.0" y="3632.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="black">[Container: PostgreSQL]</text>
+<text x="1714.0" y="3701.25" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">Користувачі, сесії</text>
+<text x="1714.0" y="3738.75" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="30" font-weight="400" fill="black">та діаграми (JSONB).</text>
+<polyline points="1684,260 1684,468" fill="none" stroke="black" stroke-width="3" stroke-dasharray="10 8"/>
+<polygon points="1684,468 1676.252551391868,450.65131013406614 1691.747448608132,450.65131013406614" fill="black"/>
+<rect x="1501.1484375" y="322.75" width="365.703125" height="74.5" fill="white"/>
+<text x="1684" y="344.375" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="25" font-weight="400" fill="black">Доставляє клієнтську частину</text>
+<text x="1684" y="375.625" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="25" font-weight="400" fill="black">[HTTP / статичні ресурси]</text>
+<polyline points="1424,584 392,584 392,832" fill="none" stroke="black" stroke-width="3"/>
+<polygon points="392,832 384.25255139186817,814.6513101340662 399.74744860813183,814.6513101340662" fill="black"/>
+<rect x="798.2109375" y="545.5" width="187.578125" height="77.0" fill="white"/>
+<text x="892" y="567.75" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="black">Відображає</text>
+<text x="892" y="600.25" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="black">[React Router]</text>
+<polyline points="1944,584 3476,584 3476,832" fill="none" stroke="black" stroke-width="3"/>
+<polygon points="3476,832 3468.252551391868,814.6513101340662 3483.747448608132,814.6513101340662" fill="black"/>
+<rect x="2546.2109375" y="545.5" width="187.578125" height="77.0" fill="white"/>
+<text x="2640" y="567.75" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="black">Відображає</text>
+<text x="2640" y="600.25" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="black">[React Router]</text>
+<polyline points="1684,700 1684,896" fill="none" stroke="black" stroke-width="3" stroke-dasharray="10 8"/>
+<polygon points="1684,896 1676.252551391868,878.6513101340662 1691.747448608132,878.6513101340662" fill="black"/>
+<rect x="1590.2109375" y="757.5" width="187.578125" height="77.0" fill="white"/>
+<text x="1684" y="779.75" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="black">Відображає</text>
+<text x="1684" y="812.25" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="black">[React Router]</text>
+<polyline points="1556,1128 1556,1208 1100,1208 1100,1288" fill="none" stroke="black" stroke-width="3" stroke-dasharray="10 8"/>
+<polygon points="1100,1288 1092.252551391868,1270.651310134066 1107.747448608132,1270.651310134066" fill="black"/>
+<rect x="1245.828125" y="1172.0" width="172.34375" height="72.0" fill="white"/>
+<text x="1332" y="1193.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="black">Передає стан</text>
+<text x="1332" y="1223.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="black">[Context API]</text>
+<polyline points="1684,1288 1684,1128" fill="none" stroke="black" stroke-width="3" stroke-dasharray="10 8"/>
+<polygon points="1684,1128 1691.747448608132,1145.348689865934 1676.252551391868,1145.348689865934" fill="black"/>
+<rect x="1606.0859375" y="1172.0" width="155.828125" height="72.0" fill="white"/>
+<text x="1684" y="1193.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="black">Змінює стан</text>
+<text x="1684" y="1223.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="black">[dispatch]</text>
+<polyline points="2284,1288 2284,1208 1816,1208 1816,1128" fill="none" stroke="black" stroke-width="3" stroke-dasharray="10 8"/>
+<polygon points="1816,1128 1823.747448608132,1145.348689865934 1808.252551391868,1145.348689865934" fill="black"/>
+<rect x="1961.6953125" y="1172.0" width="236.609375" height="72.0" fill="white"/>
+<text x="2080" y="1193.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="black">Змінює властивості</text>
+<text x="2080" y="1223.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="black">[dispatch]</text>
+<polyline points="1944,1012 2828,1012 2828,1240" fill="none" stroke="black" stroke-width="3" stroke-dasharray="10 8"/>
+<polygon points="2828,1240 2820.252551391868,1222.651310134066 2835.747448608132,1222.651310134066" fill="black"/>
+<rect x="2282.5" y="974.75" width="259.0" height="74.5" fill="white"/>
+<text x="2412" y="996.375" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="25" font-weight="400" fill="black">Зберігає чернетку</text>
+<text x="2412" y="1027.625" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="25" font-weight="400" fill="black">[Browser API / JSON]</text>
+<polyline points="3476,1064 3476,1220" fill="none" stroke="black" stroke-width="3" stroke-dasharray="10 8"/>
+<polygon points="3476,1220 3468.252551391868,1202.651310134066 3483.747448608132,1202.651310134066" fill="black"/>
+<rect x="3389.5859375" y="1108.0" width="172.828125" height="72.0" fill="white"/>
+<text x="3476" y="1129.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="black">Використовує</text>
+<text x="3476" y="1159.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="black">[Context API]</text>
+<polyline points="392,1064 392,1768 1244,1768 1244,1948" fill="none" stroke="black" stroke-width="3"/>
+<polygon points="1244,1948 1236.252551391868,1930.651310134066 1251.747448608132,1930.651310134066" fill="black"/>
+<rect x="712.5" y="1730.75" width="287.0" height="74.5" fill="white"/>
+<text x="856" y="1752.375" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="25" font-weight="400" fill="black">Запит списку діаграм</text>
+<text x="856" y="1783.625" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="25" font-weight="400" fill="black">[HTTP / JSON + cookie]</text>
+<polyline points="1424,1012 700,1012 700,1636 1376,1636 1376,1948" fill="none" stroke="black" stroke-width="3"/>
+<polygon points="1376,1948 1368.252551391868,1930.651310134066 1383.747448608132,1930.651310134066" fill="black"/>
+<rect x="936.5" y="1598.75" width="287.0" height="74.5" fill="white"/>
+<text x="1080" y="1620.375" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="25" font-weight="400" fill="black">Серверне збереження</text>
+<text x="1080" y="1651.625" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="25" font-weight="400" fill="black">[HTTP / JSON + cookie]</text>
+<polyline points="3476,1456 3476,1760 1504,1760 1504,1948" fill="none" stroke="black" stroke-width="3"/>
+<polygon points="1504,1948 1496.252551391868,1930.651310134066 1511.747448608132,1930.651310134066" fill="black"/>
+<rect x="2550.9765625" y="1722.75" width="338.046875" height="74.5" fill="white"/>
+<text x="2720" y="1744.375" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="25" font-weight="400" fill="black">Вхід, реєстрація, вихід, /me</text>
+<text x="2720" y="1775.625" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="25" font-weight="400" fill="black">[HTTP / JSON + cookie]</text>
+<polyline points="1376,2180 1376,2340" fill="none" stroke="black" stroke-width="3" stroke-dasharray="10 8"/>
+<polygon points="1376,2340 1368.252551391868,2322.651310134066 1383.747448608132,2322.651310134066" fill="black"/>
+<rect x="1313.890625" y="2224.0" width="124.21875" height="72.0" fill="white"/>
+<text x="1376" y="2245.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="black">Викликає</text>
+<text x="1376" y="2275.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="black">[функція]</text>
+<polyline points="1504,2180 1504,2260 2104,2260 2104,2340" fill="none" stroke="black" stroke-width="3" stroke-dasharray="10 8"/>
+<polygon points="2104,2340 2096.252551391868,2322.651310134066 2111.747448608132,2322.651310134066" fill="black"/>
+<rect x="1729.890625" y="2224.0" width="124.21875" height="72.0" fill="white"/>
+<text x="1792" y="2245.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="black">Викликає</text>
+<text x="1792" y="2275.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="black">[функція]</text>
+<polyline points="1376,2572 1376,2728" fill="none" stroke="black" stroke-width="3" stroke-dasharray="10 8"/>
+<polygon points="1376,2728 1368.252551391868,2710.651310134066 1383.747448608132,2710.651310134066" fill="black"/>
+<rect x="1257.3828125" y="2612.0" width="237.234375" height="72.0" fill="white"/>
+<text x="1376" y="2633.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="black">Перевіряє діаграму</text>
+<text x="1376" y="2663.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="black">[функція]</text>
+<polyline points="2104,2572 2104,2728" fill="none" stroke="black" stroke-width="3" stroke-dasharray="10 8"/>
+<polygon points="2104,2728 2096.252551391868,2710.651310134066 2111.747448608132,2710.651310134066" fill="black"/>
+<rect x="1963.7578125" y="2612.0" width="280.484375" height="72.0" fill="white"/>
+<text x="2104" y="2633.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="black">Перевіряє облікові дані</text>
+<text x="2104" y="2663.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="black">[функція]</text>
+<polyline points="1116,2456 992,2456 992,3232 1456,3232" fill="none" stroke="black" stroke-width="3" stroke-dasharray="10 8"/>
+<polygon points="1456,3232 1438.651310134066,3239.747448608132 1438.651310134066,3224.252551391868" fill="black"/>
+<rect x="951.1640625" y="2982.75" width="177.671875" height="74.5" fill="white"/>
+<text x="1040" y="3004.375" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="25" font-weight="400" fill="black">Запити до БД</text>
+<text x="1040" y="3035.625" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="25" font-weight="400" fill="black">[Prisma]</text>
+<polyline points="2364,2456 2488,2456 2488,3232 1976,3232" fill="none" stroke="black" stroke-width="3" stroke-dasharray="10 8"/>
+<polygon points="1976,3232 1993.348689865934,3224.252551391868 1993.348689865934,3239.747448608132" fill="black"/>
+<rect x="2391.1640625" y="2982.75" width="177.671875" height="74.5" fill="white"/>
+<text x="2480" y="3004.375" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="25" font-weight="400" fill="black">Запити до БД</text>
+<text x="2480" y="3035.625" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="25" font-weight="400" fill="black">[Prisma]</text>
+<polyline points="1116,2120 948,2120 948,3312 1456,3312" fill="none" stroke="black" stroke-width="3" stroke-dasharray="10 8"/>
+<polygon points="1456,3312 1438.651310134066,3319.747448608132 1438.651310134066,3304.252551391868" fill="black"/>
+<rect x="911.484375" y="2224.0" width="201.03125" height="72.0" fill="white"/>
+<text x="1012" y="2245.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="black">Перевіряє сесію</text>
+<text x="1012" y="2275.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="black">[Prisma]</text>
+<polyline points="1716,3348 1716,3512" fill="none" stroke="black" stroke-width="3" stroke-dasharray="10 8"/>
+<polygon points="1716,3512 1708.252551391868,3494.651310134066 1723.747448608132,3494.651310134066" fill="black"/>
+<rect x="1584.625" y="3416.0" width="262.75" height="72.0" fill="white"/>
+<text x="1716" y="3437.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="black">Читає та записує дані</text>
+<text x="1716" y="3467.0" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="24" font-weight="400" fill="black">[SQL]</text>
+</svg>

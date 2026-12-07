@@ -1,0 +1,203 @@
+{
+  "format": "modelynx",
+  "version": 1,
+  "title": "Modelynx: від початку до збереження",
+  "type": "ACTIVITY",
+  "data": {
+    "nodes": [
+      {
+        "x": 360,
+        "y": 20,
+        "id": "start",
+        "type": "start",
+        "title": "",
+        "width": 100,
+        "height": 80,
+        "methods": [],
+        "attributes": []
+      },
+      {
+        "x": 320,
+        "y": 140,
+        "id": "file",
+        "type": "decision",
+        "title": "Є готовий JSON?",
+        "width": 180,
+        "height": 100,
+        "methods": [],
+        "attributes": []
+      },
+      {
+        "x": 60,
+        "y": 300,
+        "id": "import",
+        "type": "action",
+        "title": "Відкрити JSON-файл",
+        "width": 240,
+        "height": 100,
+        "methods": [],
+        "attributes": []
+      },
+      {
+        "x": 620,
+        "y": 300,
+        "id": "create",
+        "type": "action",
+        "title": "Обрати тип і шаблон",
+        "width": 240,
+        "height": 100,
+        "methods": [],
+        "attributes": []
+      },
+      {
+        "x": 360,
+        "y": 460,
+        "id": "merge",
+        "type": "merge",
+        "title": "",
+        "width": 100,
+        "height": 80,
+        "methods": [],
+        "attributes": []
+      },
+      {
+        "x": 290,
+        "y": 610,
+        "id": "edit",
+        "type": "action",
+        "title": "Редагувати діаграму",
+        "width": 240,
+        "height": 100,
+        "methods": [],
+        "attributes": []
+      },
+      {
+        "x": 320,
+        "y": 790,
+        "id": "valid",
+        "type": "decision",
+        "title": "Дані коректні?",
+        "width": 180,
+        "height": 100,
+        "methods": [],
+        "attributes": []
+      },
+      {
+        "x": 10,
+        "y": 790,
+        "id": "correct",
+        "type": "action",
+        "title": "Виправити елементи",
+        "width": 220,
+        "height": 100,
+        "methods": [],
+        "attributes": []
+      },
+      {
+        "x": 290,
+        "y": 990,
+        "id": "save",
+        "type": "action",
+        "title": "Зберегти на сервері",
+        "width": 240,
+        "height": 100,
+        "methods": [],
+        "attributes": []
+      },
+      {
+        "x": 360,
+        "y": 1180,
+        "id": "end",
+        "type": "end",
+        "title": "",
+        "width": 100,
+        "height": 80,
+        "methods": [],
+        "attributes": []
+      }
+    ],
+    "connections": [
+      {
+        "id": "start-file",
+        "toId": "file",
+        "type": "flow",
+        "label": "",
+        "fromId": "start"
+      },
+      {
+        "id": "yes-file",
+        "toId": "import",
+        "type": "flow",
+        "guard": "так",
+        "label": "",
+        "fromId": "file"
+      },
+      {
+        "id": "no-file",
+        "toId": "create",
+        "type": "flow",
+        "guard": "ні",
+        "label": "",
+        "fromId": "file"
+      },
+      {
+        "id": "import-merge",
+        "toId": "merge",
+        "type": "flow",
+        "label": "",
+        "fromId": "import"
+      },
+      {
+        "id": "create-merge",
+        "toId": "merge",
+        "type": "flow",
+        "label": "",
+        "fromId": "create"
+      },
+      {
+        "id": "merge-edit",
+        "toId": "edit",
+        "type": "flow",
+        "label": "",
+        "fromId": "merge"
+      },
+      {
+        "id": "edit-valid",
+        "toId": "valid",
+        "type": "flow",
+        "label": "",
+        "fromId": "edit"
+      },
+      {
+        "id": "invalid",
+        "toId": "correct",
+        "type": "flow",
+        "guard": "ні",
+        "label": "",
+        "fromId": "valid"
+      },
+      {
+        "id": "retry",
+        "toId": "edit",
+        "type": "flow",
+        "label": "",
+        "fromId": "correct"
+      },
+      {
+        "id": "valid",
+        "toId": "save",
+        "type": "flow",
+        "guard": "так",
+        "label": "",
+        "fromId": "valid"
+      },
+      {
+        "id": "save-end",
+        "toId": "end",
+        "type": "flow",
+        "label": "",
+        "fromId": "save"
+      }
+    ]
+  }
+}

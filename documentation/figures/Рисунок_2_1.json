@@ -1,0 +1,593 @@
+{
+  "format": "modelynx",
+  "version": 1,
+  "title": "Modelynx – варіанти використання",
+  "type": "USE_CASE",
+  "data": {
+    "nodes": [
+      {
+        "id": "system",
+        "type": "systemBoundary",
+        "title": "Modelynx",
+        "x": 258,
+        "y": 27,
+        "width": 1032,
+        "height": 1869,
+        "fontSize": 20,
+        "fill": "#ffffff",
+        "stroke": "#000000",
+        "attributes": [],
+        "methods": []
+      },
+      {
+        "id": "guest",
+        "type": "actor",
+        "title": "Неавторизований користувач",
+        "x": 75,
+        "y": 234,
+        "width": 108,
+        "height": 114,
+        "fontSize": 20,
+        "fill": "#ffffff",
+        "stroke": "#000000",
+        "attributes": [],
+        "methods": []
+      },
+      {
+        "id": "auth",
+        "type": "actor",
+        "title": "Авторизований користувач",
+        "x": 75,
+        "y": 1056,
+        "width": 108,
+        "height": 114,
+        "fontSize": 20,
+        "fill": "#ffffff",
+        "stroke": "#000000",
+        "attributes": [],
+        "methods": []
+      },
+      {
+        "id": "home",
+        "type": "usecase",
+        "title": "Переглянути головну сторінку",
+        "x": 345,
+        "y": 75.6,
+        "width": 330,
+        "height": 88.8,
+        "fontSize": 20,
+        "fill": "#ffffff",
+        "stroke": "#000000",
+        "attributes": [],
+        "methods": []
+      },
+      {
+        "id": "help",
+        "type": "usecase",
+        "title": "Ознайомитися з інструкцією",
+        "x": 345,
+        "y": 183.6,
+        "width": 330,
+        "height": 88.8,
+        "fontSize": 20,
+        "fill": "#ffffff",
+        "stroke": "#000000",
+        "attributes": [],
+        "methods": []
+      },
+      {
+        "id": "register",
+        "type": "usecase",
+        "title": "Зареєструватися",
+        "x": 345,
+        "y": 303.59999999999997,
+        "width": 330,
+        "height": 88.8,
+        "fontSize": 20,
+        "fill": "#ffffff",
+        "stroke": "#000000",
+        "attributes": [],
+        "methods": []
+      },
+      {
+        "id": "login",
+        "type": "usecase",
+        "title": "Увійти до облікового запису",
+        "x": 345,
+        "y": 411.59999999999997,
+        "width": 330,
+        "height": 88.8,
+        "fontSize": 20,
+        "fill": "#ffffff",
+        "stroke": "#000000",
+        "attributes": [],
+        "methods": []
+      },
+      {
+        "id": "logout",
+        "type": "usecase",
+        "title": "Вийти з облікового запису",
+        "x": 345,
+        "y": 519.6,
+        "width": 330,
+        "height": 88.8,
+        "fontSize": 20,
+        "fill": "#ffffff",
+        "stroke": "#000000",
+        "attributes": [],
+        "methods": []
+      },
+      {
+        "id": "create",
+        "type": "usecase",
+        "title": "Створити нову діаграму",
+        "x": 345,
+        "y": 651.6,
+        "width": 330,
+        "height": 88.8,
+        "fontSize": 20,
+        "fill": "#ffffff",
+        "stroke": "#000000",
+        "attributes": [],
+        "methods": []
+      },
+      {
+        "id": "import",
+        "type": "usecase",
+        "title": "Імпортувати діаграму з JSON",
+        "x": 345,
+        "y": 795.6,
+        "width": 330,
+        "height": 88.8,
+        "fontSize": 20,
+        "fill": "#ffffff",
+        "stroke": "#000000",
+        "attributes": [],
+        "methods": []
+      },
+      {
+        "id": "library",
+        "type": "usecase",
+        "title": "Переглянути власні діаграми; знайти потрібну",
+        "x": 345,
+        "y": 933.5999999999999,
+        "width": 330,
+        "height": 88.8,
+        "fontSize": 20,
+        "fill": "#ffffff",
+        "stroke": "#000000",
+        "attributes": [],
+        "methods": []
+      },
+      {
+        "id": "open",
+        "type": "usecase",
+        "title": "Відкрити діаграму із власної бібліотеки",
+        "x": 345,
+        "y": 1047.6,
+        "width": 330,
+        "height": 88.8,
+        "fontSize": 20,
+        "fill": "#ffffff",
+        "stroke": "#000000",
+        "attributes": [],
+        "methods": []
+      },
+      {
+        "id": "edit",
+        "type": "usecase",
+        "title": "Редагувати діаграму",
+        "x": 345,
+        "y": 1161.6,
+        "width": 330,
+        "height": 88.8,
+        "fontSize": 20,
+        "fill": "#ffffff",
+        "stroke": "#000000",
+        "attributes": [],
+        "methods": []
+      },
+      {
+        "id": "save",
+        "type": "usecase",
+        "title": "Зберегти діаграму на сервері",
+        "x": 345,
+        "y": 1275.6,
+        "width": 330,
+        "height": 88.8,
+        "fontSize": 20,
+        "fill": "#ffffff",
+        "stroke": "#000000",
+        "attributes": [],
+        "methods": []
+      },
+      {
+        "id": "json",
+        "type": "usecase",
+        "title": "Зберегти JSON-файл",
+        "x": 345,
+        "y": 1389.6,
+        "width": 330,
+        "height": 88.8,
+        "fontSize": 20,
+        "fill": "#ffffff",
+        "stroke": "#000000",
+        "attributes": [],
+        "methods": []
+      },
+      {
+        "id": "svg",
+        "type": "usecase",
+        "title": "Експортувати діаграму у SVG",
+        "x": 345,
+        "y": 1503.6,
+        "width": 330,
+        "height": 88.8,
+        "fontSize": 20,
+        "fill": "#ffffff",
+        "stroke": "#000000",
+        "attributes": [],
+        "methods": []
+      },
+      {
+        "id": "png",
+        "type": "usecase",
+        "title": "Експортувати діаграму у PNG",
+        "x": 345,
+        "y": 1617.6,
+        "width": 330,
+        "height": 88.8,
+        "fontSize": 20,
+        "fill": "#ffffff",
+        "stroke": "#000000",
+        "attributes": [],
+        "methods": []
+      },
+      {
+        "id": "draft",
+        "type": "usecase",
+        "title": "Відновити локальну чернетку",
+        "x": 345,
+        "y": 1731.6,
+        "width": 330,
+        "height": 88.8,
+        "fontSize": 20,
+        "fill": "#ffffff",
+        "stroke": "#000000",
+        "attributes": [],
+        "methods": []
+      },
+      {
+        "id": "type",
+        "type": "usecase",
+        "title": "Обрати тип діаграми",
+        "x": 882,
+        "y": 615.6,
+        "width": 360,
+        "height": 88.8,
+        "fontSize": 20,
+        "fill": "#ffffff",
+        "stroke": "#000000",
+        "attributes": [],
+        "methods": []
+      },
+      {
+        "id": "initial",
+        "type": "usecase",
+        "title": "Обрати шаблон або порожнє полотно",
+        "x": 882,
+        "y": 723.6,
+        "width": 360,
+        "height": 88.8,
+        "fontSize": 20,
+        "fill": "#ffffff",
+        "stroke": "#000000",
+        "attributes": [],
+        "methods": []
+      },
+      {
+        "id": "validate",
+        "type": "usecase",
+        "title": "Перевірити JSON-документ",
+        "x": 882,
+        "y": 831.6,
+        "width": 360,
+        "height": 88.8,
+        "fontSize": 20,
+        "fill": "#ffffff",
+        "stroke": "#000000",
+        "attributes": [],
+        "methods": []
+      },
+      {
+        "id": "add",
+        "type": "usecase",
+        "title": "Додати елемент",
+        "x": 882,
+        "y": 999.5999999999999,
+        "width": 360,
+        "height": 88.8,
+        "fontSize": 20,
+        "fill": "#ffffff",
+        "stroke": "#000000",
+        "attributes": [],
+        "methods": []
+      },
+      {
+        "id": "properties",
+        "type": "usecase",
+        "title": "Налаштувати властивості елемента",
+        "x": 882,
+        "y": 1113.6,
+        "width": 360,
+        "height": 88.8,
+        "fontSize": 20,
+        "fill": "#ffffff",
+        "stroke": "#000000",
+        "attributes": [],
+        "methods": []
+      },
+      {
+        "id": "link",
+        "type": "usecase",
+        "title": "Додати зв’язок між елементами",
+        "x": 882,
+        "y": 1227.6,
+        "width": 360,
+        "height": 88.8,
+        "fontSize": 20,
+        "fill": "#ffffff",
+        "stroke": "#000000",
+        "attributes": [],
+        "methods": []
+      },
+      {
+        "id": "move",
+        "type": "usecase",
+        "title": "Перемістити елемент",
+        "x": 882,
+        "y": 1341.6,
+        "width": 360,
+        "height": 88.8,
+        "fontSize": 20,
+        "fill": "#ffffff",
+        "stroke": "#000000",
+        "attributes": [],
+        "methods": []
+      },
+      {
+        "id": "delete",
+        "type": "usecase",
+        "title": "Видалити елемент або зв’язок",
+        "x": 882,
+        "y": 1455.6,
+        "width": 360,
+        "height": 88.8,
+        "fontSize": 20,
+        "fill": "#ffffff",
+        "stroke": "#000000",
+        "attributes": [],
+        "methods": []
+      },
+      {
+        "id": "history",
+        "type": "usecase",
+        "title": "Скасувати або повторити дію",
+        "x": 882,
+        "y": 1569.6,
+        "width": 360,
+        "height": 88.8,
+        "fontSize": 20,
+        "fill": "#ffffff",
+        "stroke": "#000000",
+        "attributes": [],
+        "methods": []
+      },
+      {
+        "id": "group",
+        "type": "usecase",
+        "title": "Працювати з групою елементів",
+        "x": 882,
+        "y": 1683.6,
+        "width": 360,
+        "height": 88.8,
+        "fontSize": 20,
+        "fill": "#ffffff",
+        "stroke": "#000000",
+        "attributes": [],
+        "methods": []
+      }
+    ],
+    "connections": [
+      {
+        "id": "c1",
+        "fromId": "guest",
+        "toId": "home",
+        "type": "association",
+        "label": ""
+      },
+      {
+        "id": "c2",
+        "fromId": "guest",
+        "toId": "help",
+        "type": "association",
+        "label": ""
+      },
+      {
+        "id": "c3",
+        "fromId": "guest",
+        "toId": "register",
+        "type": "association",
+        "label": ""
+      },
+      {
+        "id": "c4",
+        "fromId": "guest",
+        "toId": "login",
+        "type": "association",
+        "label": ""
+      },
+      {
+        "id": "c5",
+        "fromId": "auth",
+        "toId": "home",
+        "type": "association",
+        "label": ""
+      },
+      {
+        "id": "c6",
+        "fromId": "auth",
+        "toId": "help",
+        "type": "association",
+        "label": ""
+      },
+      {
+        "id": "c7",
+        "fromId": "auth",
+        "toId": "logout",
+        "type": "association",
+        "label": ""
+      },
+      {
+        "id": "c8",
+        "fromId": "auth",
+        "toId": "create",
+        "type": "association",
+        "label": ""
+      },
+      {
+        "id": "c9",
+        "fromId": "auth",
+        "toId": "import",
+        "type": "association",
+        "label": ""
+      },
+      {
+        "id": "c10",
+        "fromId": "auth",
+        "toId": "library",
+        "type": "association",
+        "label": ""
+      },
+      {
+        "id": "c11",
+        "fromId": "auth",
+        "toId": "open",
+        "type": "association",
+        "label": ""
+      },
+      {
+        "id": "c12",
+        "fromId": "auth",
+        "toId": "edit",
+        "type": "association",
+        "label": ""
+      },
+      {
+        "id": "c13",
+        "fromId": "auth",
+        "toId": "save",
+        "type": "association",
+        "label": ""
+      },
+      {
+        "id": "c14",
+        "fromId": "auth",
+        "toId": "json",
+        "type": "association",
+        "label": ""
+      },
+      {
+        "id": "c15",
+        "fromId": "auth",
+        "toId": "svg",
+        "type": "association",
+        "label": ""
+      },
+      {
+        "id": "c16",
+        "fromId": "auth",
+        "toId": "png",
+        "type": "association",
+        "label": ""
+      },
+      {
+        "id": "c17",
+        "fromId": "auth",
+        "toId": "draft",
+        "type": "association",
+        "label": ""
+      },
+      {
+        "id": "c18",
+        "fromId": "create",
+        "toId": "type",
+        "type": "include",
+        "label": ""
+      },
+      {
+        "id": "c19",
+        "fromId": "create",
+        "toId": "initial",
+        "type": "include",
+        "label": ""
+      },
+      {
+        "id": "c20",
+        "fromId": "import",
+        "toId": "validate",
+        "type": "include",
+        "label": ""
+      },
+      {
+        "id": "c21",
+        "fromId": "add",
+        "toId": "edit",
+        "type": "inheritance",
+        "label": ""
+      },
+      {
+        "id": "c22",
+        "fromId": "properties",
+        "toId": "edit",
+        "type": "inheritance",
+        "label": ""
+      },
+      {
+        "id": "c23",
+        "fromId": "link",
+        "toId": "edit",
+        "type": "inheritance",
+        "label": ""
+      },
+      {
+        "id": "c24",
+        "fromId": "move",
+        "toId": "edit",
+        "type": "inheritance",
+        "label": ""
+      },
+      {
+        "id": "c25",
+        "fromId": "delete",
+        "toId": "edit",
+        "type": "inheritance",
+        "label": ""
+      },
+      {
+        "id": "c26",
+        "fromId": "history",
+        "toId": "edit",
+        "type": "inheritance",
+        "label": ""
+      },
+      {
+        "id": "c27",
+        "fromId": "group",
+        "toId": "edit",
+        "type": "inheritance",
+        "label": ""
+      }
+    ]
+  }
+}

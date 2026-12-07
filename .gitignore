@@ -1,0 +1,17 @@
+node_modules/
+dist/
+dist-profile/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+.vscode/
+.idea/
+~$*
+*.tmp
+*.bak
+*.swp
+*.swo
+Thumbs.db

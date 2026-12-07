@@ -1,0 +1,120 @@
+{
+  "format": "modelynx",
+  "version": 1,
+  "title": "Modelynx: структура збережених даних",
+  "type": "CLASS",
+  "data": {
+    "nodes": [
+      {
+        "x": 40,
+        "y": 80,
+        "id": "user",
+        "type": "class",
+        "title": "Користувач",
+        "width": 270,
+        "height": 260,
+        "methods": [],
+        "attributes": [
+          "- id: int",
+          "- email: string",
+          "- passwordHash: string",
+          "- failedAttempts: int",
+          "- lockUntil: DateTime?",
+          "- createdAt: DateTime",
+          "- updatedAt: DateTime"
+        ]
+      },
+      {
+        "x": 530,
+        "y": 80,
+        "id": "diagram",
+        "type": "class",
+        "title": "Діаграма",
+        "width": 300,
+        "height": 260,
+        "methods": [],
+        "attributes": [
+          "- id: int",
+          "- title: string",
+          "- type: DiagramType",
+          "- data: Json",
+          "- userId: int",
+          "- createdAt: DateTime",
+          "- updatedAt: DateTime"
+        ]
+      },
+      {
+        "x": 40,
+        "y": 530,
+        "id": "session",
+        "type": "class",
+        "title": "Сесія",
+        "width": 270,
+        "height": 210,
+        "methods": [],
+        "attributes": [
+          "- id: UUID",
+          "- userId: int",
+          "- expiresAt: DateTime",
+          "- createdAt: DateTime"
+        ]
+      },
+      {
+        "x": 530,
+        "y": 530,
+        "id": "type",
+        "type": "enumeration",
+        "title": "DiagramType",
+        "width": 300,
+        "height": 210,
+        "methods": [],
+        "attributes": ["CLASS", "USE_CASE", "SEQUENCE", "ACTIVITY"]
+      },
+      {
+        "x": 1050,
+        "y": 80,
+        "id": "data",
+        "type": "dataType",
+        "title": "Вміст діаграми",
+        "width": 300,
+        "height": 260,
+        "methods": [],
+        "attributes": ["nodes: Вузол[]", "connections: Зв’язок[]"]
+      }
+    ],
+    "connections": [
+      {
+        "id": "owns",
+        "toId": "diagram",
+        "type": "association",
+        "label": "володіє",
+        "fromId": "user",
+        "toMultiplicity": "0..*",
+        "fromMultiplicity": "1"
+      },
+      {
+        "id": "sessions",
+        "toId": "session",
+        "type": "association",
+        "label": "має",
+        "fromId": "user",
+        "toMultiplicity": "0..*",
+        "fromMultiplicity": "1"
+      },
+      {
+        "id": "typed",
+        "toId": "type",
+        "type": "dependency",
+        "label": "тип діаграми",
+        "fromId": "diagram"
+      },
+      {
+        "id": "content",
+        "toId": "data",
+        "type": "dependency",
+        "label": "структура JSON",
+        "fromId": "diagram"
+      }
+    ]
+  }
+}

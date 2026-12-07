@@ -1,0 +1,186 @@
+@font-face {
+  font-family: 'Special Gothic Expanded One';
+  src: url('/brand/special-gothic-expanded-one.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Geologica';
+  src: url('/brand/geologica.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+:root {
+  --font-body: 'Geologica', sans-serif;
+  --brand-purple: #a449f4;
+}
+body,
+button,
+input,
+select,
+textarea {
+  font-family: var(--font-body);
+}
+body .modelynx-landing,
+body .work-header,
+body .editor-shell,
+body .auth-screen,
+body .guide-page,
+body .guide-not-found,
+body .diagram-library {
+  font-family: var(--font-body);
+}
+body
+  :is(
+    .hero-eyebrow,
+    .eyebrow,
+    .hero-bottom,
+    .hero-footnote,
+    .intro-coordinate,
+    .art-caption,
+    .panel-bottom,
+    .tile-topline,
+    .concept-label,
+    .demo-topbar,
+    .demo-status,
+    .footer-columns h2,
+    .footer-bottom,
+    .auth-eyebrow,
+    .auth-art-label,
+    .auth-art-bottom,
+    .auth-story-note,
+    .auth-panel-caption,
+    .auth-footer
+  ) {
+  font-family: var(--font-body);
+}
+.brand-wordmark {
+  font-family: 'Special Gothic Expanded One', sans-serif;
+  font-weight: 400;
+  font-synthesis: none;
+  letter-spacing: -0.025em;
+  white-space: nowrap;
+  line-height: 1.15;
+  color: #f7f3fb;
+  text-shadow: none;
+}
+.brand-mark {
+  display: inline-block;
+  position: relative;
+  flex: none;
+  width: 34px;
+  height: 39px;
+  vertical-align: middle;
+  isolation: isolate;
+}
+.brand-mark svg {
+  position: absolute;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+  display: block;
+}
+.brand-mark-color {
+  mask-image: linear-gradient(110deg, #000 36%, transparent 64%);
+  mask-size: 320% 100%;
+  mask-position: 100% 0;
+  transition: mask-position 2.1s cubic-bezier(0.22, 0.7, 0.24, 1);
+  pointer-events: none;
+}
+.brand-mark:hover .brand-mark-color,
+.brand-mark:focus-visible .brand-mark-color,
+a:hover > .brand-mark .brand-mark-color,
+a:focus-visible > .brand-mark .brand-mark-color {
+  mask-position: 0 0;
+}
+.brand-mark--hero {
+  display: block;
+  width: clamp(115px, 13vw, 185px);
+  height: clamp(132px, 15vw, 210px);
+  margin: 0 auto 12px;
+  outline-offset: 7px;
+  border-radius: 10px;
+}
+.brand-mark--hero:focus-visible {
+  outline: 2px solid #bd7cf8;
+}
+.hero-content {
+  width: 100%;
+}
+.modelynx-landing .hero-content h1 {
+  font-size: clamp(40px, 8.8vw, 128px);
+  line-height: 1.15;
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  padding: 0;
+  background: none;
+  color: #f7f3fb;
+  text-shadow: none;
+}
+.landing-brand,
+.auth-brand {
+  font-size: 20px;
+}
+.work-brand {
+  font-size: 18px;
+}
+.brand-letter {
+  display: inline-block;
+}
+.brand-wordmark--reference .brand-letter-x {
+  background: linear-gradient(45deg, #f7f3fb 0 51%, transparent 51% 57%, #a449f4 57% 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+@media (max-width: 700px) {
+  .landing-brand,
+  .auth-brand {
+    font-size: 17px;
+  }
+  .work-brand {
+    font-size: 15px;
+  }
+  .brand-mark {
+    width: 28px;
+    height: 32px;
+  }
+  .brand-mark--hero {
+    width: 115px;
+    height: 132px;
+  }
+  .modelynx-landing .hero-content h1 {
+    font-size: clamp(32px, 9vw, 62px);
+  }
+  .hero-eyebrow {
+    margin-bottom: 15px;
+  }
+  .hero-description {
+    font-size: 13px;
+    margin: 20px 0 24px;
+  }
+  .landing-hero {
+    min-height: 650px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .brand-mark-color {
+    transition: none;
+  }
+}
+.brand-mark {
+  mix-blend-mode: screen;
+}
+.brand-mark image {
+  filter: contrast(1.2);
+}
+.brand-mark-static {
+  mask: none;
+  transition: none;
+}
+:is(.landing-brand, .work-brand, .auth-brand) > .brand-wordmark {
+  position: relative;
+  top: 2px;
+}
