@@ -15,7 +15,6 @@
 | server/controllers, routes, middleware | API та перевірка авторизації                          |
 | server/prisma                          | Схема бази й історія міграцій                         |
 | shared                                 | Спільні UML-правила клієнта й сервера                 |
-| documentation                          | Архітектура, правила UML та сценарій демонстрації     |
 | documentation/coursework               | Документи курсової роботи та графічні матеріали       |
 
 ## Локальний запуск
